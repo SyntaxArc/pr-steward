@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.11.1] - 2026-12-20
+
+- Skip session guidance outside Git worktrees, including bare repositories.
+- Avoid one `basename` subprocess per skill while preserving the skill list.
+
 ## [0.11.0] - 2026-11-07
 
 - Added Codex plugin support ([PR #133](https://github.com/SyntaxArc/pr-steward/pull/133), [issue #132](https://github.com/SyntaxArc/pr-steward/issues/132)).
